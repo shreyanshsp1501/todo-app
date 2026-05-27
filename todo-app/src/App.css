@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://source.unsplash.com/1600x900/?nature,abstract') no-repeat center center fixed;
+  background-size: cover;
+  animation: bgChange 2s infinite alternate;
+}
+
+@keyframes bgChange {
+  0% { background: url('https://source.unsplash.com/1600x900/?nature') no-repeat center center fixed; }
+  50% { background: url('https://source.unsplash.com/1600x900/?technology') no-repeat center center fixed; }
+  100% { background: url('https://source.unsplash.com/1600x900/?abstract') no-repeat center center fixed; }
+}
+
+.app {
+  max-width: 500px;
+  margin: 80px auto;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  animation: bgChange 2s infinite alternate;
+}
+
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  margin-left: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f9f9f9;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
