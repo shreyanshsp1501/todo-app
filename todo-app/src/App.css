@@ -10,7 +10,6 @@ body {
   50% { background: url('https://source.unsplash.com/1600x900/?technology') no-repeat center center fixed; }
   100% { background: url('https://source.unsplash.com/1600x900/?abstract') no-repeat center center fixed; }
 }
-
 .app {
   max-width: 500px;
   margin: 80px auto;
